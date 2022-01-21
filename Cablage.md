@@ -1,0 +1,1 @@
+Résistance de pullup de 10kohms entre le PIN de l'interrupteur et GND
