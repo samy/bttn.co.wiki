@@ -1,4 +1,3 @@
-# Matériel utilisé
 - Une carte ESP32, ou toute autre carte compatible Arduino et WiFi (j'ai utilisé le [uPesy ESP32 Wroom DevKit](https://upesy.com/products/upesy-esp32-wroom-devkit-board))
 - Un bouton poussoir (n'importe quel modèle peut convenir mais c'est ici un [EG START](https://www.amazon.fr/gp/product/B01MSNXLN0/) qui a été retenu
 - Une LED pour indiquer que le bouton a été enfoncé (ici on utilise celle du bouton)
