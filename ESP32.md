@@ -1,4 +1,3 @@
-# Pinout de l'ESP32
 ![](https://circuits4you.com/wp-content/uploads/2018/12/ESP32-Pinout.jpg)
 
 # GPIO Pins
