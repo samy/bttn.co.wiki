@@ -1,1 +1,0 @@
-Buzzer connecté à un service d'automatisation (Integromat dans le projet initial).
